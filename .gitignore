@@ -78,13 +78,12 @@ firmware/**/build/
 Description/*KE_HOACH*
 Description/*DANH_GIA*
 docs/gemini_tv3/
-docs/TV3_plan/
 docs/POSTGRES_LOCAL_SETUP.md
 docs/RA_SOAT_VA_CAP_NHAT_BAO_CAO.md
 
-# Tài liệu bài giảng, sách tham khảo & đề bài
-*.pptx
-*.pdf
+# Slide bài giảng và PDF đề bài lưu cục bộ. Báo cáo và slide của nhóm được theo dõi.
+/docs/Chapter_[1-6]_IoT_*.pptx
+ĐỀ BÀI ĐỒ ÁN KẾT THÚC HỌC PHẦN.pdf
 
 *.md
 

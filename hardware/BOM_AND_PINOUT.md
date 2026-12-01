@@ -105,6 +105,8 @@ Mỗi LED phải mắc nối tiếp với **một điện trở 330 Ω**. Không
 
 ## 6. Mô phỏng trên Wokwi
 
+Xem [sơ đồ đấu nối Wokwi](wiring-wokwi.png) và [ảnh nguyên mẫu đã lắp](prototype.jpg) trích từ báo cáo đồ án. Tệp [diagram.json](../firmware/diagram.json) chứa cấu hình mạch mô phỏng.
+
 Mô hình mạch TV1 được cấu hình tại liên kết sau:
 
 **https://wokwi.com/projects/478943345627574273**
