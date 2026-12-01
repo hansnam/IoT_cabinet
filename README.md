@@ -1,6 +1,6 @@
 # Hệ Thống IoT Giám Sát Nhiệt Độ, Độ Ẩm Và Điều Khiển Thông Gió Tủ Mạng (`IoT Cabinet`)
 
-> **Tài liệu báo cáo chính thức:** [HỆ THỐNG IOT GIÁM SÁT NHIỆT ĐỘ, ĐỘ ẨM VÀ ĐIỀU KHIỂN MẠNG .docx](<docs/HỆ THỐNG IOT GIÁM SÁT NHIỆT ĐỘ, ĐỘ ẨM VÀ ĐIỀU KHIỂN MẠNG .docx>)  
+> **Tài liệu báo cáo chính thức:** [HỆ THỐNG IOT GIÁM SÁT NHIỆT ĐỘ, ĐỘ ẨM VÀ ĐIỀU KHIỂN MẠNG .docx](<docs\HỆ THỐNG IOT GIÁM SÁT NHIỆT ĐỘ, ĐỘ ẨM VÀ ĐIỀU KHIỂN MẠNG.docx>)  
 
 Hệ thống giám sát nhiệt độ, độ ẩm, cảnh báo sự cố và điều khiển quạt thông gió cho tủ thiết bị mạng (Scope P0). Hệ thống được xây dựng theo kiến trúc **4 tầng hướng sự kiện**: thiết bị biên **ESP32** xử lý an toàn tại chỗ, **Eclipse Mosquitto** quản lý kết nối MQTT + Dynamic Security, **Django REST API + MQTT Worker + PostgreSQL** xử lý nghiệp vụ/bảo mật/Outbox, và **React + Vite + Recharts** hiển thị dashboard vận hành trực quan.
 
